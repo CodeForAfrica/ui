@@ -262,7 +262,7 @@ catalog:
   require-from-string: ^2.0.2
   robots-txt-parse: ^2.0.1
   scheduler: ^0.23.2
-  semver: "^7.8.5" # used by @babel/code
+  semver: "^7.8.6" # used by @babel/code
   sharp: ^0.35.5
   shiki: ^1.18.0
   simple-oauth2: ^4.2.0
